@@ -1,15 +1,25 @@
 # FancyEngine 2
 
-Der Windows-Desktop mit Widgets, Dock, Hintergründen, Startmodi und Sperrbildschirm.
+Der Windows-Desktop mit Widgets, Dock, Startmenü, Hintergründen, Startmodi und Sperrbildschirm.
 
-**[Neueste Version herunterladen](https://github.com/Pikaswelt/FancyEngine2-Download/releases/latest)**
+**[FancyEngine 2 herunterladen](https://github.com/Pikaswelt/FancyEngine2-Download/releases/latest/download/FancyEngine2-Setup.exe)** (Windows 10 und 11, 64 Bit)
 
-1. `FancyEngine2.exe` herunterladen und starten. Eine Installation ist nicht nötig.
-2. Wer Version 1 nutzt, muss nichts einrichten: Version 2 übernimmt beim ersten Start Einstellungen und Hintergründe.
+Verfügbar ab 27. Dezember 2026, 20:00 Uhr.
+
+1. `FancyEngine2-Setup.exe` starten. Admin-Rechte sind nicht nötig.
+2. Wer FancyEngine 1 nutzt, muss nichts einrichten: Das Setup entfernt sie und übernimmt Einstellungen und Hintergründe.
 3. Updates findet FancyEngine 2 selbst. Abschalten lässt sich das unter **System**.
 
-`FancySzenen.exe` (3D- und Web-Hintergründe) und `FancyKI.exe` (KI-Anbindung) lädt FancyEngine 2 bei Bedarf selbst,
-unter **Zusatzmodule**.
+Ohne Installation geht es mit `FancyEngine2.exe` aus dem [neuesten Release](https://github.com/Pikaswelt/FancyEngine2-Download/releases/latest).
+`FancySzenen.exe` (3D- und Web-Hintergründe) und `FancyKI.exe` (KI-Anbindung) lädt FancyEngine 2 bei Bedarf selbst.
+
+## Eigene 3D-Modelle als Hintergrund
+
+Unter **Hintergrund** eine `.glb`-, `.gltf`- oder Blender-Datei wählen. Kamera, Licht und Animationen kommen aus der
+Datei. Für `.blend` muss Blender installiert sein. Zum Ausprobieren liegt dort „3D-Auto“ bereit.
+
+Das Auto beruht auf „[Car Concept](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept)“ von
+Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), verändert.
 
 ## Datenschutz
 
